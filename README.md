@@ -1,28 +1,22 @@
-# students-management-system
-web application
-this system manages student academic data 
-team members:- 
-Pragati Pawar
-Vaishnavi Kemkar
-project description:-
+## Project title 
+students-management-system
+## team members:- 
+1.Pragati Pawar:- fronted developer
+2.Vaishnavi Kemkar:-backend developer
+## project description:-
 The Student Management System is a web-based application developed to manage and maintain student information digitally. It helps educational institutions store, organize, update, and manage student records efficiently.
-
 The system uses HTML, CSS, and JavaScript for the frontend, Python (Flask) for the backend, and SQL (MySQL) for database management.
-
 This application allows administrators to add new students, view student details, update student information, delete records, manage attendance, maintain marks, and generate student reports.
-
 The main purpose of this project is to reduce manual paperwork, save time, improve data accuracy, and provide an easy way to manage student information.
-3. Technologies Used
-Technology	Purpose
+## Technologies Used
 HTML	Create web page structure
 CSS	Design and styling
 JavaScript	Add interactivity and validation
 Python (Flask)	Backend development
 MySQL	Store student records
 VS Code	Code editor
-4. Main Modules
+## Main Modules
 1. Admin Module
-
 Admin can log in and manage the complete student management system.
 2. Student Registration Module
 
@@ -39,7 +33,7 @@ Add, update and view student examination marks and grades.
 6. Report Module
 
 Generate student reports, attendance reports and academic performance reports.
-5. Main Features
+##  Main Features
 1. Admin login and authentication.
 2. Student registration.
 3. Add, edit and delete student details.
@@ -50,7 +44,7 @@ Generate student reports, attendance reports and academic performance reports.
 8. Generate student reports.
 9. Store records in an SQL database.
 10. User-friendly dashboard.
-6. Database Tables
+##  Database Tables
 You can create the following SQL tables:
 Table Name	Information Stored
 Admin	Admin login details
@@ -59,16 +53,16 @@ Courses	Course information
 Attendance	Daily attendance
 Marks	Examination marks
 Users	Login credentials
-7. Project Objectives
+## Project Objectives
 - To develop a digital student record management system.
 - To reduce manual paperwork.
 - To maintain accurate student information.
 - To simplify attendance and marks management.
 - To provide quick access to student records.
 - To improve the efficiency of educational institutions.
-8. Expected Outcome
+## Expected Outcome
 After completing this project, we will have a fully functional web-based Student Management System where administrators can manage student details, attendance, marks and reports through a user-friendly interface.
-9. Future Scope
+## Future Scope
 - Student and teacher separate login.
 - Online fee payment management.
 - Parent login portal.
